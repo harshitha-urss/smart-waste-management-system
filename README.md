@@ -121,9 +121,9 @@ Can be extended to real IoT hardware.
 
 ---
 
-## 🚀 Live Deployment
+## Live Deployment
 
-🌍 Public URL:  
+Public URL:  
 https://smart-waste-management-system-bpyt.onrender.com/
 
 - AI inference runs on server
@@ -140,7 +140,7 @@ https://smart-waste-management-system-bpyt.onrender.com/
 
 ---
 
-## 📄 License
+## License
 This project is licensed under the MIT License.
 
 ---
