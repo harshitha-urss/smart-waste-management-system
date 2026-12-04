@@ -9,7 +9,7 @@ https://smart-waste-management-system-bpyt.onrender.com/
 
 ---
 
-## 📌 Problem Statement
+## Problem Statement
 
 Improper waste segregation leads to environmental pollution, inefficient recycling, and increased landfill usage. Manual segregation is unreliable and not scalable.
 
